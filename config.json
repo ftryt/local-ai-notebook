@@ -1,0 +1,6 @@
+{
+  "db_path": "data/notes.db",
+  "ollama_host": "http://localhost:11434",
+  "ollama_model": "llama3.2",
+  "ollama_timeout_seconds": 30.0
+}
